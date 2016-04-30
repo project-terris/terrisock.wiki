@@ -1,4 +1,3 @@
-#UDP Echo Server
 Below demonstrates simple code using terrisock to create a simple UDP echo server. This demonstrates how to send and receive data on the UDP client system, aswell as how to receive and echo back received data on the server side
 
 ##UDPClient.cpp
