@@ -33,12 +33,17 @@ Each method that gets a value returns the represented set value, or 0 on failure
 An example of setting the `SocketOptions::setAddressReusable()` method to true could look like this:
 ```cpp
 
+#include <SocketOptions.h>
+#include <tcp/TCPSocket.h>
+
+using namespace terrisock;
+
 int main(){
 
     TCPSocket * socket = new TCPSocket();
 
     if(!SocketOptions::setAddressReusable(socket)){
-        cerr << "Failed To Set The Socket To Reusable
+        cerr << "Failed To Set The Socket To Reusable" << endl;
         return 1;
     }
 
