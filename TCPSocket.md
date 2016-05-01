@@ -1,5 +1,8 @@
 TCPSocket.h contains the primary class for creating TCPSockets for client interfacing with the network. Currently this version only supports transmission and receiving of data through String types. Support for additional types and ability to create your own type is coming soon.
 
+####Namespace: `terrisock`
+####Include: `<tcp/TCPSocket.h>`
+
 #Constructors
 
 ####TCPSocket()
